@@ -1,0 +1,5 @@
+echo "pandas
+numpy
+matplotlib
+seaborn
+scikit-learn" > requirements.txt
